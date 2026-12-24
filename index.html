@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЁлкаМаркет — Время дарить радость</title>
+  <link rel="stylesheet" href="grina.css">
+</head>
+<body>
+  <input type="radio" name="theme" id="theme-cream" class="state-input" checked>
+  <input type="radio" name="theme" id="theme-night" class="state-input">
+  <input type="checkbox" id="pause-snow" class="state-input">
+  <input type="checkbox" id="boost-glow" class="state-input">
+  <input type="checkbox" id="envelope-toggle" class="state-input">
+
+  <input type="radio" name="wish" id="wish-1" class="state-input" checked>
+  <input type="radio" name="wish" id="wish-2" class="state-input">
+  <input type="radio" name="wish" id="wish-3" class="state-input">
+  <input type="radio" name="wish" id="wish-4" class="state-input">
+  <input type="radio" name="wish" id="wish-5" class="state-input">
+  <input type="radio" name="wish" id="wish-6" class="state-input">
+  <input type="radio" name="wish" id="wish-7" class="state-input">
+  <input type="radio" name="wish" id="wish-8" class="state-input">
+  <input type="radio" name="wish" id="wish-9" class="state-input">
+  <input type="radio" name="wish" id="wish-10" class="state-input">
+
+  <div class="poster-shell">
+    <div class="candy-frame"></div>
+
+    <div class="snow-layer">
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+      <span class="flake"></span>
+    </div>
+
+    <div class="tangerine-bg">
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+      <span class="bg-tangerine"></span>
+    </div>
+
+    <div class="side-grinch side-grinch-left" aria-hidden="true">
+      <svg viewBox="0 0 220 260">
+        <g class="grinch-arm">
+          <path d="M148 188 Q185 148 196 105" stroke="#5fa832" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <circle cx="197" cy="102" r="14" fill="#68b836"/>
+        </g>
+        <ellipse cx="110" cy="215" rx="58" ry="62" fill="#5fa832"/>
+        <path d="M62 184 Q110 206 158 184 L164 204 Q110 224 56 204 Z" fill="#f9f5ee"/>
+        <circle cx="110" cy="122" r="46" fill="#68b836"/>
+        <path d="M66 96 Q110 42 156 96 Z" fill="#c62828"/>
+        <rect x="60" y="90" width="100" height="16" rx="8" fill="#f9f5ee"/>
+        <circle cx="164" cy="70" r="11" fill="#f9f5ee"/>
+        <ellipse cx="94" cy="122" rx="9" ry="7" fill="#ffe14d"/>
+        <ellipse cx="126" cy="122" rx="9" ry="7" fill="#ffe14d"/>
+        <circle cx="95" cy="122" r="3.5" fill="#1e2412"/>
+        <circle cx="125" cy="122" r="3.5" fill="#1e2412"/>
+        <path d="M84 143 Q110 162 136 143" stroke="#243b11" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="side-grinch side-grinch-right" aria-hidden="true">
+      <svg viewBox="0 0 220 260">
+        <g class="grinch-arm">
+          <path d="M148 188 Q185 148 196 105" stroke="#5fa832" stroke-width="22" stroke-linecap="round" fill="none"/>
+          <circle cx="197" cy="102" r="14" fill="#68b836"/>
+        </g>
+        <ellipse cx="110" cy="215" rx="58" ry="62" fill="#5fa832"/>
+        <path d="M62 184 Q110 206 158 184 L164 204 Q110 224 56 204 Z" fill="#f9f5ee"/>
+        <circle cx="110" cy="122" r="46" fill="#68b836"/>
+        <path d="M66 96 Q110 42 156 96 Z" fill="#c62828"/>
+        <rect x="60" y="90" width="100" height="16" rx="8" fill="#f9f5ee"/>
+        <circle cx="164" cy="70" r="11" fill="#f9f5ee"/>
+        <ellipse cx="94" cy="122" rx="9" ry="7" fill="#ffe14d"/>
+        <ellipse cx="126" cy="122" rx="9" ry="7" fill="#ffe14d"/>
+        <circle cx="95" cy="122" r="3.5" fill="#1e2412"/>
+        <circle cx="125" cy="122" r="3.5" fill="#1e2412"/>
+        <path d="M84 143 Q110 162 136 143" stroke="#243b11" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+
+    <main class="poster">
+      <header class="hero-header">
+        <p class="hero-top">НЕ ДАЙ УНЕСТИ</p>
+        <h1 class="hero-main">ТВОЙ ПОДАРОК!</h1>
+      </header>
+
+      <div class="control-bar">
+        <label for="theme-cream" class="pill">Кремовый</label>
+        <label for="theme-night" class="pill">Ночной</label>
+        <label for="pause-snow" class="pill">Пауза снега</label>
+        <label for="boost-glow" class="pill">Яркое табло</label>
+      </div>
+
+      <section class="flip-timer" aria-label="Таймер до Нового года">
+        <div class="flip-item">
+          <div class="flip-card">09</div>
+          <span class="flip-label">ДНЕЙ</span>
+        </div>
+        <div class="flip-item">
+          <div class="flip-card">08</div>
+          <span class="flip-label">ЧАСОВ</span>
+        </div>
+        <div class="flip-item">
+          <div class="flip-card">53</div>
+          <span class="flip-label">МИНУТ</span>
+        </div>
+        <div class="flip-item">
+          <div class="flip-card">25</div>
+          <span class="flip-label">СЕКУНД</span>
+        </div>
+      </section>
+
+      <section class="scene">
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <label for="envelope-toggle" class="seal">Открыть</label>
+
+          <div class="letter">
+            <p class="date-mark">1 января 2027</p>
+            <h2 class="heading">С наступающим Новым годом</h2>
+            <p class="message">
+              Пусть зима будет уютной, дела спорятся без лишней спешки, а дома всегда ждет свет и хорошее настроение.
+            </p>
+
+            <div class="recipient-row">
+              <label for="recipient" class="recipient-label">Кому открытка</label>
+              <input id="recipient" type="text" class="recipient-input" placeholder="Введите имя">
+            </div>
+
+            <div class="wish-output">
+              <p class="wish-text wish-text-1">Счастливых праздников и Нового 2027 года!</p>
+              <p class="wish-text wish-text-2">Пусть каждый месяц нового года приносит добрые новости и повод для улыбки.</p>
+              <p class="wish-text wish-text-3">Желаю крепкого здоровья, теплых встреч с близкими и спокойных вечеров.</p>
+              <p class="wish-text wish-text-4">Пусть смелые планы складываются легко, а мечты находят дорогу к делу.</p>
+              <p class="wish-text wish-text-5">Пусть в доме всегда пахнет мандаринами, хвоей и свежим чаем.</p>
+              <p class="wish-text wish-text-6">Пусть в новом году хватит времени на отдых, книги и поездки туда, куда давно тянет.</p>
+              <p class="wish-text wish-text-7">Желаю легких понедельников, ясных мыслей и приятных мелочей каждый день.</p>
+              <p class="wish-text wish-text-8">Пусть рядом будут люди, с которыми тепло молчать и весело смеяться.</p>
+              <p class="wish-text wish-text-9">Пусть работа радует результатом, а свободные вечера остаются только для себя.</p>
+              <p class="wish-text wish-text-10">Пусть 2027 год запомнится как спокойный, щедрый на удачу и очень добрый.</p>
+            </div>
+
+            <div class="controls">
+              <label for="wish-2" class="btn btn-accent wish-next wish-next-1">Другое пожелание</label>
+              <label for="wish-3" class="btn btn-accent wish-next wish-next-2">Другое пожелание</label>
+              <label for="wish-4" class="btn btn-accent wish-next wish-next-3">Другое пожелание</label>
+              <label for="wish-5" class="btn btn-accent wish-next wish-next-4">Другое пожелание</label>
+              <label for="wish-6" class="btn btn-accent wish-next wish-next-5">Другое пожелание</label>
+              <label for="wish-7" class="btn btn-accent wish-next wish-next-6">Другое пожелание</label>
+              <label for="wish-8" class="btn btn-accent wish-next wish-next-7">Другое пожелание</label>
+              <label for="wish-9" class="btn btn-accent wish-next wish-next-8">Другое пожелание</label>
+              <label for="wish-10" class="btn btn-accent wish-next wish-next-9">Другое пожелание</label>
+              <label for="wish-1" class="btn btn-accent wish-next wish-next-10">Другое пожелание</label>
+              <label for="envelope-toggle" class="btn">Свернуть в конверт</label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-strip">
+        <h3 class="gallery-title">Новогодние картинки</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#172844"/>
+              <circle cx="142" cy="28" r="14" fill="#ffe69b"/>
+              <path d="M0 95 Q45 78 90 92 T180 88 L180 120 L0 120 Z" fill="#eaf3ff"/>
+              <rect x="34" y="64" width="26" height="30" rx="4" fill="#872837"/>
+              <rect x="78" y="54" width="32" height="40" rx="5" fill="#2c5364"/>
+              <rect x="124" y="68" width="24" height="26" rx="4" fill="#b36b28"/>
+            </svg>
+            <p class="gallery-caption">Ночной Ктоград</p>
+          </div>
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#f7ebdc"/>
+              <path d="M40 86 Q90 12 142 86 Z" fill="#c62828"/>
+              <rect x="34" y="80" width="114" height="18" rx="9" fill="#ffffff"/>
+              <circle cx="146" cy="54" r="12" fill="#ffffff"/>
+            </svg>
+            <p class="gallery-caption">Колпак Гринча</p>
+          </div>
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#fff3e2"/>
+              <circle cx="72" cy="68" r="28" fill="#ff8f1f"/>
+              <circle cx="114" cy="72" r="24" fill="#ffa336"/>
+              <ellipse cx="76" cy="36" rx="14" ry="6" fill="#2f7d32"/>
+            </svg>
+            <p class="gallery-caption">Мандарины</p>
+          </div>
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#f5e6d8"/>
+              <ellipse cx="90" cy="78" rx="40" ry="30" fill="#b71c22"/>
+              <path d="M68 48 L90 34 L112 48 Z" fill="#d32f2f"/>
+              <rect x="66" y="47" width="48" height="7" rx="3" fill="#f0d79c"/>
+            </svg>
+            <p class="gallery-caption">Мешок подарков</p>
+          </div>
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#e9f4e1"/>
+              <path d="M90 94 C42 64 44 28 74 30 C84 31 90 40 90 40 C90 40 96 31 106 30 C136 28 138 64 90 94 Z" fill="#d32f2f"/>
+            </svg>
+            <p class="gallery-caption">Сердце Гринча</p>
+          </div>
+          <div class="gallery-item">
+            <svg class="gallery-art" viewBox="0 0 180 120">
+              <rect width="180" height="120" fill="#e8f1ee"/>
+              <polygon points="90,18 54,62 126,62" fill="#24713a"/>
+              <polygon points="90,42 44,92 136,92" fill="#1d5e30"/>
+              <rect x="82" y="92" width="16" height="14" fill="#6e472b"/>
+              <circle cx="90" cy="18" r="6" fill="#f3c63d"/>
+            </svg>
+            <p class="gallery-caption">Новогодняя елка</p>
+          </div>
+        </div>
+        <a href="music.mp3" class="pill music-link">Включить музыку</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
